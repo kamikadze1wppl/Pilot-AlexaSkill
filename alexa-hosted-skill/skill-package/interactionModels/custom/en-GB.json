@@ -1,0 +1,122 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "pilot telewizji",
+      "intents": [
+        {
+          "name": "PlayIntent",
+          "samples": [
+            "odtwarzaj",
+            "włącz",
+            "graj",
+            "start",
+            "play"
+          ]
+        },
+        {
+          "name": "PauseIntent",
+          "samples": [
+            "pauza",
+            "zatrzymaj tymczasowo",
+            "wstrzymaj",
+            "stopuj"
+          ]
+        },
+        {
+          "name": "StopIntent",
+          "samples": [
+            "zatrzymaj",
+            "zakończ",
+            "przestań"
+          ]
+        },
+        {
+          "name": "NextIntent",
+          "samples": [
+            "następny",
+            "przewiń dalej",
+            "dalej"
+          ]
+        },
+        {
+          "name": "PreviousIntent",
+          "samples": [
+            "poprzedni",
+            "przewiń wstecz",
+            "wstecz"
+          ]
+        },
+        {
+          "name": "VolumeUpIntent",
+          "samples": [
+            "głośniej",
+            "zwiększ głośność",
+            "podgłośnij"
+          ]
+        },
+        {
+          "name": "VolumeDownIntent",
+          "samples": [
+            "ciszej",
+            "zmniejsz głośność",
+            "ścisz"
+          ]
+        },
+        {
+          "name": "LaunchAppIntent",
+          "slots": [
+            {
+              "name": "App",
+              "type": "APP_TYPE"
+            }
+          ],
+          "samples": [
+            "otwórz {App}",
+            "włącz {App}",
+            "uruchom {App}",
+            "otwórz aplikację {App}",
+            "włącz aplikację {App}",
+            "uruchom aplikację {App}"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent"
+        },
+        {
+          "name": "AMAZON.CancelIntent"
+        },
+        {
+          "name": "AMAZON.StopIntent"
+        },
+        {
+          "name": "AMAZON.FallbackIntent"
+        }
+      ],
+      "types": [
+        {
+          "name": "APP_TYPE",
+          "values": [
+            {
+              "name": {
+                "value": "Netflix",
+                "synonyms": ["netflix"]
+              }
+            },
+            {
+              "name": {
+                "value": "CDA",
+                "synonyms": ["cda"]
+              }
+            },
+            {
+              "name": {
+                "value": "Telewizja",
+                "synonyms": ["telewizję", "telewizja", "gonettv", "gonet tv", "gonet.tv", "gonet"]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

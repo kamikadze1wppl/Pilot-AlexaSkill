@@ -1,0 +1,29 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-GB": {
+          "summary": "Control your Fire TV with Polish commands.",
+          "examplePhrases": [
+            "Alexa, open pilot telewizji",
+            "Alexa, ask pilot telewizji to pause",
+            "Alexa, ask pilot telewizji to open Netflix"
+          ],
+          "keywords": ["Fire TV", "remote", "Polish"],
+          "name": "Pilot Telewizji",
+          "description": "This skill lets you control your Fire TV using Polish voice commands for play, pause, navigation, volume and launching apps such as Netflix, CDA and telewizja."
+        }
+      },
+      "isAvailableWorldwide": true,
+      "testingInstructions": "To test, say: 'Alexa, open pilot telewizji' and then say one of the supported commands such as 'pauza' or 'otwórz Netflix'."
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "REPLACE_WITH_LAMBDA_ARN"
+        }
+      }
+    },
+    "manifestVersion": "1.0"
+  }
+}
